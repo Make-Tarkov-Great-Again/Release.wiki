@@ -14,8 +14,8 @@ In short, lack of creative direction and consent from the Boss-man.
 ## Milestones
 1. Create stable and modular backend server
    > Refactor for readability and efficiency
+
    > Create documentation/wiki for ease-of-understanding
 2. Adapt and Create Content
    > Port current content to Backend
-
 3. Explore what will separate us from the rest
