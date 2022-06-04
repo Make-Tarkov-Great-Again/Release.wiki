@@ -15,8 +15,7 @@ In short, lack of creative direction and consent from the Boss-man.
 1. Create stable and modular backend server
    > Refactor for readability and efficiency
    > Create documentation/wiki for ease-of-understanding
-3. Adapt and Create Content
+2. Adapt and Create Content
    > Port current content to Backend
 
-4. Craft Experience Overhaul
-   > Details pending
+3. Explore what will separate us from the rest
