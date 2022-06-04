@@ -10,3 +10,13 @@ We are promising however, our ability to deliver the quality and enriching exper
 
 ## Okay, why couldn't you do this with 'Altered Escape'?
 In short, lack of creative direction and consent from the Boss-man. 
+
+## Milestones
+1. Create stable and modular backend server
+   > Refactor for readability and efficiency
+   > Create documentation/wiki for ease-of-understanding
+3. Adapt and Create Content
+   > Port current content to Backend
+
+4. Craft Experience Overhaul
+   > Details pending
